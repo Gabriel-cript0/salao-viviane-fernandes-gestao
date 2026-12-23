@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dev-dist/
+.env
+.env.local
+.env.*.local
+desktop.ini
+Attached Element Context from Integrated.txt
+tsconfig.tsbuildinfo
